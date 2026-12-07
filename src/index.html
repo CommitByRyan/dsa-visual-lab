@@ -9,7 +9,8 @@
   <meta name="format-detection" content="telephone=no,address=no">
   <meta name="apple-mobile-web-app-status-bar-style" content="white">
   <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-  <title>meoo-app-name</title>
+  <meta name="description" content="数据结构与算法状态帧动画学习应用：25 个可视化单元与三语言代码对照。">
+  <title>数据结构看得见 · DSA Visual Lab</title>
   <script><%= htmlWebpackPlugin.options.script %></script>
   <style>
     html,
@@ -25,21 +26,17 @@
       align-items: center;
       justify-content: center;
     }
-    .__app-hero {
-      width: 160px;
-      height: 160px;
-      object-fit: contain;
+    .__app-loading {
+      color: #9a8f85;
+      font: 600 14px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+      letter-spacing: .08em;
     }
   </style>
 </head>
 
 <body>
   <div id="app">
-    <img
-      class="__app-hero"
-      src="https://img.alicdn.com/imgextra/i4/O1CN018N1JQc1lXjjIBL6wa_!!6000000004829-1-tps-1000-1000.gif"
-      alt="loading"
-    >
+    <div class="__app-loading">数据加载中…</div>
   </div>
 </body>
 
